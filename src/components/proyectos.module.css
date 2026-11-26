@@ -53,6 +53,11 @@
     object-fit: cover;
     border-radius: 24px;
 }
+
+.imagenPuntoVenta {
+    border: 1px solid;
+}
+
 .proyecto h3{
     font-size: 30px;
 }

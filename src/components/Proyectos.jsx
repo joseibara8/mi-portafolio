@@ -86,10 +86,14 @@ const Proyectos = () => {
 
 
           <div className={estilos.proyecto}>
-            <img src="/proximamente.png" alt="" />
+            <img
+              className={estilos.imagenPuntoVenta}
+              src="/punto_de_venta.png"
+              alt=""
+            />
             <h3>punto de venta</h3>
             <p>
-              sistema de punto de ventas para abarrotes, con gestion de productos, categorias y ventas
+              sistema de punto de ventas en desarrollo permite buscar productos, agregarlos al carrito, cobrar una venta, descontar o agregar existencias y guardar la operación en el historial. También permite crear y editar productos desde inventario. se agregara proximamente la seccion de configuracion y reportes y se resolvera cualquier problema
             </p>
 
             <div className={estilos.iconos}>
@@ -130,13 +134,23 @@ const Proyectos = () => {
               </div>
             </div>
             <div className={estilos.contenedorbotones}>
-              <button className={estilos.botonDemo} type="button">
+              <a
+                className={estilos.botonDemo}
+                href="https://punto-de-venta-rosy-five.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <img src="/exterior (1).png" alt="" />
-                proximamente
-              </button>
-              <button className={estilos.botonCodigo} type="button">
-                proximamente
-              </button>
+                Demo
+              </a>
+              <a
+                className={estilos.botonCodigo}
+                href="https://github.com/joseibara8/punto-de-venta"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver codigo
+              </a>
             </div>
           </div>
           
