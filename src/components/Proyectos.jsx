@@ -136,7 +136,7 @@ const Proyectos = () => {
             <div className={estilos.contenedorbotones}>
               <a
                 className={estilos.botonDemo}
-                href="https://punto-de-venta-rosy-five.vercel.app/"
+                href="https://punto-de-venta-delta.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
